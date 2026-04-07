@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Lunyra Web Design</title>
+    <meta
+      name="description"
+      content="Contactez Lunyra Web Design pour discuter de votre projet de site web, refonte ou landing page."
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <a href="index.html" class="logo" aria-label="Accueil Lunyra Web Design">
+            Lunyra <span>Web Design</span>
+          </a>
+
+          <nav class="site-nav" aria-label="Navigation principale">
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projets.html">Projets</a></li>
+              <li><a href="a-propos.html">À propos</a></li>
+              <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+
+            <button
+              class="menu-toggle"
+              type="button"
+              aria-label="Ouvrir le menu"
+              aria-expanded="false"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <nav class="mobile-nav hidden-desktop" aria-label="Navigation mobile">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container text-center reveal">
+          <span class="eyebrow">Contact</span>
+          <h1 class="section-title">Parlons de votre projet</h1>
+          <p class="section-subtitle">
+            Vous avez besoin d’un site vitrine, d’une refonte ou d’une landing page ?
+            Décrivez votre besoin et je vous répondrai dans les meilleurs délais.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-sm">
+        <div class="container">
+          <div class="grid-2">
+            <div class="card reveal">
+              <h2>Informations de contact</h2>
+              <p>
+                Vous pouvez utiliser le formulaire ci-contre ou me contacter directement
+                par email pour présenter votre projet.
+              </p>
+
+              <div class="mt-3">
+                <p><strong>Email :</strong> <a href="mailto:bonjour@lunyra.fr">bonjour@lunyra.fr</a></p>
+                <p><strong>Délai de réponse :</strong> 24 à 48h en moyenne</p>
+                <p><strong>Type de projets :</strong> site vitrine, refonte, landing page, UX/UI</p>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <form
+                data-contact-form
+                action="mailto:bonjour@lunyra.fr"
+                method="post"
+                enctype="text/plain"
+              >
+                <div class="form-group">
+                  <label for="nom">Nom</label>
+                  <input type="text" id="nom" name="nom" required />
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="type-projet">Type de projet</label>
+                  <select id="type-projet" name="type-projet">
+                    <option value="">Sélectionner</option>
+                    <option value="site-vitrine">Site vitrine</option>
+                    <option value="refonte">Refonte de site</option>
+                    <option value="landing-page">Landing page</option>
+                    <option value="ux-ui">Optimisation UX/UI</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="budget">Budget</label>
+                  <select id="budget" name="budget">
+                    <option value="">Sélectionner</option>
+                    <option value="moins-1000">Moins de 1000 €</option>
+                    <option value="1000-2500">1000 € – 2500 €</option>
+                    <option value="2500-5000">2500 € – 5000 €</option>
+                    <option value="plus-5000">Plus de 5000 €</option>
+                  </select>
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Décrivez votre projet, vos objectifs et vos besoins."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="mt-3">
+                  <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <h2>Un projet clair commence souvent par un bon échange</h2>
+            <p>
+              Même si votre besoin n’est pas encore parfaitement défini, vous pouvez
+              déjà me présenter votre activité, vos objectifs et votre contexte.
+            </p>
+            <div class="btn-group">
+              <a href="mailto:bonjour@lunyra.fr" class="btn btn-primary">Écrire par email</a>
+              <a href="services.html" class="btn btn-secondary">Voir les services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">Lunyra <span>Web Design</span></a>
+            <p>
+              Création de sites web modernes, clairs et efficaces pour les
+              entrepreneurs, startups et PME.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Navigation</h3>
+            <div class="footer-links">
+              <a href="index.html">Accueil</a>
+              <a href="services.html">Services</a>
+              <a href="projets.html">Projets</a>
+              <a href="a-propos.html">À propos</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Informations</h3>
+            <div class="footer-legal">
+              <a href="mailto:bonjour@lunyra.fr">bonjour@lunyra.fr</a>
+              <a href="mentions-legales.html">Mentions légales</a>
+              <a href="politique-confidentialite.html">Politique de confidentialité</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Lunyra Web Design. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
